@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Hello Example</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; }
+    button { padding: 8px 12px; }
+  </style>
+</head>
+<body>
+  <h1>Hello NodeJS!!</h1>
+  <p>Click below to call the AJAX route from dhruv's page.</p>
+  <button onclick="loadMessage()">Call /gethello</button>
+  <p id="output">Waiting...</p>
+
+  <script>
+    async function loadMessage() {
+      try {
+        const response = await fetch('/gethello');
+        const text = await response.text();
+        document.getElementById('output').textContent = text;
+      } catch (error) {
+        document.getElementById('output').textContent = 'Request failed';
+      }
+    }
+  </script>
+</body>
+</html>

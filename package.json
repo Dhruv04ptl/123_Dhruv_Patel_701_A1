@@ -1,0 +1,22 @@
+{
+  "name": "rno-dhruv-701-a1",
+  "version": "1.0.0",
+  "description": "Simple Node.js assignment solutions for RNO dhruv",
+  "main": "index.js",
+  "scripts": {
+    "server": "node problem1_gethello/server.js",
+    "test": "node problem8_package_scripts/test.js",
+    "hello": "node problem1_gethello/server.js",
+    "chatbot": "node problem3_chatbot/index.js",
+    "zip": "node problem4_zip_create/createZip.js"
+  },
+  "keywords": [
+    "nodejs",
+    "assignment",
+    "dhruv"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "adm-zip": "^0.6.0"
+  }
+}
